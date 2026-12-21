@@ -23,6 +23,8 @@ def load_data():
 
 spacex_df = load_data()
 sites = sorted(spacex_df["Launch Site"].dropna().unique())
+payload_min = max(0, int(spacex_df["Payload Mass (kg)"].min() // 1000 * 1000))
+payload_max = int(((spacex_df["Payload Mass (kg)"].max() + 999) // 1000) * 1000)
 app = Dash(__name__)
 app.title = "SpaceX Falcon 9 Launch Dashboard"
 app.layout = html.Div([
@@ -36,9 +38,9 @@ app.layout = html.Div([
     html.Br(),
     html.Label("Payload Mass Range (kg):"),
     dcc.RangeSlider(
-        id="payload-slider", min=0, max=10000, step=1000,
-        marks={i: str(i) for i in range(0, 10001, 1000)},
-        value=[0, 10000], allowCross=False,
+        id="payload-slider", min=payload_min, max=payload_max, step=1000,
+        marks={i: str(i) for i in range(payload_min, payload_max + 1, 1000)},
+        value=[payload_min, payload_max], allowCross=False,
     ),
     html.Div([
         dcc.Graph(id="success-pie-chart"),
