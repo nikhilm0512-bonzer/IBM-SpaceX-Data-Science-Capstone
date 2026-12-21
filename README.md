@@ -49,3 +49,16 @@ Create and activate a Python virtual environment, install the packages used in t
 - [SpaceX API](https://api.spacexdata.com/)
 - [Wikipedia: List of Falcon 9 and Falcon Heavy launches](https://en.wikipedia.org/wiki/List_of_Falcon_9_and_Falcon_Heavy_launches)
 - [IBM Skills Network](https://skills.network/)
+
+
+## Additional project assets
+
+- `notebooks/05_spaceX_data_wrangling_completed.ipynb` — completes the IBM data-wrangling tasks and exports `dataset_part_2.csv` when executed.
+- `notebooks/06_spaceX_eda_sql_completed.ipynb` — SQL query cells for the ten IBM SQLite tasks.
+- `notebooks/07_spaceX_folium_analysis_completed.ipynb` — launch-site circles and clustered outcome markers. Coastline/proximity distances require coordinates measured interactively; no distances are fabricated.
+- `dashboard/spacex_dash_app.py` — Plotly Dash launch-site dropdown, payload range slider, outcomes pie chart and payload/outcome scatter plot.
+- `requirements.txt` — Python dependencies.
+
+### Important execution status
+
+These assets have been added as source code. They have **not** been executed end-to-end in this GitHub session. Run the notebooks locally, verify outputs, and save the generated CSVs/maps/screenshots before treating the project or report as submission-ready. The dashboard downloads the IBM-provided launch CSV when a local copy is not present.
