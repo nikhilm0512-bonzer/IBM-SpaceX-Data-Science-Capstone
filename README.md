@@ -20,7 +20,7 @@ Explore historical Falcon 9 launch data and build a machine-learning model to pr
 Python, Pandas, NumPy, Matplotlib, Seaborn, SQL, Folium, Plotly Dash and scikit-learn.
 
 ## Project status
-This repository has just been initialized. The notebooks, datasets, dashboard source and verified results still need to be added.
+Six IBM SpaceX capstone notebooks have been uploaded: API data collection, web scraping, Python EDA/visualization, SQL EDA, Folium launch-site analysis, and machine-learning prediction. The notebooks are currently source files; they still need to be reviewed and run, and some contain unfinished TODO sections. The data-wrangling notebook, dashboard source, datasets, and verified final results still need to be added.
 
 **Important:** No model accuracy, chart findings or SQL results are claimed here until they have been produced by executing the project notebooks. The report currently available is a draft and contains placeholders; it is not a final IBM submission.
 
